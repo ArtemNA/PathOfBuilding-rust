@@ -1,5 +1,7 @@
 # Path of Building (Rust)
 
+> **This project is no longer maintained.** 0.2.10, on Path of Building 2.69.0, is the last release: it keeps working, but there will be no further updates, fixes or new Path of Building versions. The repository is archived and read-only.
+
 A fast, cross-platform rewrite of [Path of Building Community](https://github.com/PathOfBuildingCommunity/PathOfBuilding), the community fork of Path of Building, the build planner for Path of Exile, in Rust: the calculation engine and the whole desktop interface.
 
 **This is not a fork in the usual sense, but a complete rewrite that stays as close to the original as possible.** No Lua runs in it and it does not share the original's git history, while its logic is a faithful port of the original's and it uses the original's data (see [Credits](#credits-and-licenses)). All the credit for the planner, its calculations and its data belongs to the Path of Building Community.
